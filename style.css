@@ -1,0 +1,227 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+p {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.navbar-nav {
+    margin: auto;
+    justify-content: space-around;
+}
+
+.carousel-item img {
+    width: 95%;
+}
+
+.text-justify {
+    text-align: justify;
+}
+
+.gradient-container {
+    background: linear-gradient(
+        90deg,
+        rgb(220, 53, 69, 1),
+        rgb(255, 193, 7, 0.5),
+        rgb(32, 201, 151, 1)
+    );
+
+    padding-bottom: 8rem;
+}
+
+.gradient-container-two {
+    background-color: whitesmoke;
+}
+
+.nav-scrolled {
+  background-color: white !important;
+}
+
+@import url(https://db.onlinewebfonts.com/c/a3fd7039bc65684a34371b2002a7711e?family=TCCC-UnityHeadline+Bold);
+
+@font-face {
+    font-family: "TCCC-UnityHeadline Bold";
+    src: url("https://db.onlinewebfonts.com/t/a3fd7039bc65684a34371b2002a7711e.eot");
+    src: url("https://db.onlinewebfonts.com/t/a3fd7039bc65684a34371b2002a7711e.eot?#iefix")format("embedded-opentype"),
+    url("https://db.onlinewebfonts.com/t/a3fd7039bc65684a34371b2002a7711e.woff2")format("woff2"),
+    url("https://db.onlinewebfonts.com/t/a3fd7039bc65684a34371b2002a7711e.woff")format("woff"),
+    url("https://db.onlinewebfonts.com/t/a3fd7039bc65684a34371b2002a7711e.ttf")format("truetype"),
+    url("https://db.onlinewebfonts.com/t/a3fd7039bc65684a34371b2002a7711e.svg#TCCC-UnityHeadline Bold")format("svg");
+}
+
+.card, .btn-see-all, .unleash-potential, .say-hi-team {
+    font-family: "TCCC-UnityHeadline Bold";
+}
+
+.btn-us-english {
+    outline: 1px solid white;
+}
+
+.btn-us-english img {
+    width: 30px;
+}
+
+.btn-see-all {
+    outline: 1px solid black;
+    outline-offset: 0;
+    transition: outline-offset 0.1s 0.1s ease;
+}
+
+.btn-see-all:hover {
+    outline-offset: 3px;
+}
+
+
+.carousel-wrapper {
+    overflow: hidden;
+    width: 100%;
+}
+
+.card-carousel {
+  flex-wrap: nowrap;
+  gap: 1rem;
+}
+
+.card-carousel .card {
+  flex: 0 0 33.333%;
+  transition: transform 0.10s ease;
+}
+
+@media (max-width: 991px) {
+  .card-carousel .card {
+    flex: 0 0 100%; /* sm → 1 card per slide */
+  }
+
+  .unleash-potential {
+    width: 100% !important;
+    padding: 3rem 0 3rem .0 !important;
+  }
+
+  .unleash-potential h1 {
+    font-size: 3rem !important;
+    line-height: 3rem !important;
+  }
+
+  .unleash {
+    padding-right: 2rem !important;
+  }
+
+  .potential {
+    padding-left: .50rem !important ;
+  }
+
+  .refresh-career img {
+    width: 100%;
+    margin-bottom: 1rem !important;
+  }
+
+  .start-next-chapter img {
+    width: 100%;
+    }
+
+    .footer-link-social-media {
+      display: flex;
+      flex-wrap: wrap;
+      padding-left: 30px;
+      padding-right: 30px;
+    }
+
+
+  
+}
+
+
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.carousel-dots span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ccc;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.carousel-dots span.active {
+  background: #000;
+}
+
+.unleash-potential h1 {
+    font-size: 10rem;
+    line-height: 10rem;
+}
+
+.unleash {
+    padding-right: 17rem;
+}
+
+.potential {
+    padding-left: 10rem;
+}
+
+.gradient-container-three {
+    background: linear-gradient(
+  90deg,
+  rgba(108, 224, 155, 0.9),
+  rgba(255, 255, 255, 0.3),    
+  rgba(7, 213, 240, 0.9)  
+);
+
+}
+
+.say-hi-team > div {
+  display: grid;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+/* Images */
+.say-hi-team img {
+  width: 10rem;
+  height: 4rem;
+  object-fit: contain;
+}
+
+/* LG screens (≥992px) → 4 images per row */
+@media (min-width: 992px) {
+  .say-hi-team > div {
+    grid-template-columns: repeat(4, 10rem);
+  }
+}
+
+/* SM & MD screens (<992px) → 3 images per row */
+@media (max-width: 991px) {
+  .say-hi-team > div {
+    grid-template-columns: repeat(3, 10rem);
+  }
+}
+
+@media (max-width: 576px) {
+  .say-hi-team > div {
+    grid-template-columns: repeat(2, 10rem);
+  }
+}
+
+.footer-links p {
+  padding-top: 1.5rem;
+  align-items: first baseline;
+}
+
+.social-media-icon img {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+
